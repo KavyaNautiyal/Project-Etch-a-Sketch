@@ -1,0 +1,36 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container{
+    margin-top: 50px;
+    margin-bottom: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    height: 500px;
+    border: 2px solid brown;
+    background-color: aqua;
+}
+.smallbox{
+    border: 1px solid rgb(245, 74, 12);
+    cursor: pointer;
+   
+    
+}
+.btn{
+    padding: 15px 20px 15px 20px;
+    cursor: pointer;
+    background-color: blue;
+    border: none;
+    border-radius: 50px;
+}
